@@ -12,8 +12,9 @@ A keyboard-accessible, single-page demo (index.html) that helps shelter staff ex
 
 ## Model metrics
 
-- Compact model AUC: 0.668
-- Large model AUC: 0.719
+- Compact model AUC: 0.6677
+- HGB AUC: 0.6955
+- LightGBM AUC: 0.6969
 
 These figures are reported model performance metrics only; they are not a claim of real-world impact.
 
