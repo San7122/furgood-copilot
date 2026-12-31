@@ -31,7 +31,7 @@ small{color:#7a6a5a}footer{padding:24px;text-align:center;color:#7a6a5a;font-siz
 <h2>1 · Long-stay risk — pick a pet</h2>
 <div class="grid" id="pets"></div>
 
-<div class="card" style="margin-top:16px"><h2>2 · Risk score &amp; why <span class='badge med'>ACTUAL MODEL PREDICTION · parity PASS · compact AUC 0.668 / large AUC 0.719 · sample pets</span></h2><div id="risk"></div></div>
+<div class="card" style="margin-top:16px"><h2>2 · Risk score &amp; why <span class='badge med'>ACTUAL MODEL PREDICTION · parity PASS · compact AUC 0.668 / large HGB AUC 0.6955 · sample pets</span></h2><div id="risk"></div></div>
 
 <div class="grid" style="margin-top:16px">
 <div class="card"><h2>3 · AI listing improver</h2>
@@ -50,7 +50,7 @@ small{color:#7a6a5a}footer{padding:24px;text-align:center;color:#7a6a5a;font-siz
 <small>Micro-donation concept: donors fund a named long-stay pet's food, vet care and promotion boost. No real payments in this demo; no adoption or donation impact is claimed.</small></div>
 
 <div class="card" style="margin-top:16px"><h2>How it works (zero-cost architecture)</h2>
-<p>Risk model trained: HistGradientBoosting holdout ROC-AUC 0.719 (CV 0.710), exportable PairLogReg AUC 0.706 for $0 static JS. Scores above are actual compact-model predictions on sample pets. Gradient-boosted trees on tabular listing features (age, photos, description length, health, sterilisation) trained on the Kaggle adoption dataset. Copy generation: disclosed template + optional free-tier LLM with caching, so repeated campaigns cost ~$0. Hosting: static site. No PetFinder.my scraping. All sample data labelled.</p></div>
+<p>Risk model trained: HistGradientBoosting holdout ROC-AUC 0.6955 (executable notebook; earlier richer-feature 0.719 historical) (CV 0.710), exportable PairLogReg AUC 0.706 for $0 static JS. Scores above are actual compact-model predictions on sample pets. Gradient-boosted trees on tabular listing features (age, photos, description length, health, sterilisation) trained on the Kaggle adoption dataset. Copy generation: disclosed template + optional free-tier LLM with caching, so repeated campaigns cost ~$0. Hosting: static site. No PetFinder.my scraping. All sample data labelled.</p></div>
 </div>
 <footer>FurGood Copilot · Kaggle PetFinder.my AI Fur Good entry in progress · Data: Kaggle starter datasets · AI usage disclosed · No fake impact claims</footer>
 <script>
